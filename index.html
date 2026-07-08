@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posyandu Desa Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Posyandu Desa Sehat</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#kalkulator">Cek Status Anak</a></li>
+                    <li><a href="#edukasi">Edukasi</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Selamat Datang di Portal Posyandu Desa</h2>
+            <p>Mewujudkan generasi desa yang sehat, cerdas, dan bebas stunting melalui pelayanan kesehatan berkala.</p>
+             <p>Bersama KKN Duta Bangsa Surakarta</p>
+            <a href="#kalkulator" class="btn">Cek Status Gizi Anak</a>
+        </div>
+    </section>
+
+    <section id="kalkulator" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Kalkulator Status Gizi Mandiri</h2>
+            <p class="text-center">Ketahui status berat badan ideal berdasarkan tinggi badan untuk mendeteksi dini gizi kurang pada anak.</p>
+            
+            <div class="calc-box">
+                <div class="form-group">
+                    <label for="namaAnak">Nama Anak:</label>
+                    <input type="text" id="namaAnak" placeholder="Masukkan nama anak">
+                </div>
+                <div class="form-group">
+                    <label for="berat">Berat Badan (kg):</label>
+                    <input type="number" id="berat" step="0.1" placeholder="Contoh: 12.5">
+                </div>
+                <div class="form-group">
+                    <label for="tinggi">Tinggi Badan (cm):</label>
+                    <input type="number" id="tinggi" placeholder="Contoh: 85">
+                </div>
+                <button onclick="hitungStatus()" class="btn-calc">Cek Hasil</button>
+
+                <div id="hasilKalkulator" class="hasil-box" style="display: none;">
+                    <h4>Hasil Analisis:</h4>
+                    <p id="teksHasil"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="edukasi" class="section">
+        <div class="container">
+            <h2 class="section-title">Informasi & Edukasi Kesehatan</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Pencegahan Stunting</h3>
+                    <p>Stunting dapat dicegah sejak masa kehamilan dengan memberikan nutrisi yang cukup, rajin mengonsumsi TTD, dan memberikan ASI eksklusif selama 6 bulan.</p>
+                </div>
+                <div class="card">
+                    <h3>Pentingnya Imunisasi</h3>
+                    <p>Imunisasi dasar lengkap melindungi buah hati dari berbagai penyakit berbahaya seperti campak, polio, difteri, dan tetanus.</p>
+                </div>
+                <div class="card">
+                    <h3>Menu PMT Sehat</h3>
+                    <p>Pemberian Makanan Tambahan (PMT) tidak harus mahal. Manfaatkan pangan lokal seperti telur, tahu, tempe, dan sayuran segar di sekitar rumah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Posyandu Desa Sehat. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
